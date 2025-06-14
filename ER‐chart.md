@@ -1,1 +1,1 @@
-![ER-chart](https://github.com/s-lexx/TestGuru/blob/task_4/ER-chart.drawio)
+![ER-chart](https://github.com/s-lexx/TestGuru/blob/task_4/ER.png)
